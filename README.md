@@ -5,7 +5,7 @@ Official website for **Al-Muhtada Quran Academy** — an online Quran learning p
 ## Structure
 
 - `index.html` — Main landing page and course/trial booking interface
-- `css/style.css` — Responsive Emerald, Ivory & Gold theme styling
+- `css/style.css` — Responsive Lavender & White theme styling
 - `js/main.js` — Course filtering, currency switcher (`USD`, `GBP`, `PKR`), FAQ accordion, and WhatsApp trial booking builder
 - `assets/` — Custom visual assets (`hero-quran.jpg`, `academy-banner.jpg`)
 
